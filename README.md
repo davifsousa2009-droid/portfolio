@@ -10,9 +10,7 @@ Estudante do curso Técnico em Informática no SENAI, em Varginha (MG), a caminh
 |----|-----------|-------|
 | 01 | Portfólio + Landing Page | [index.html](index.html) |
 | 02 | Capa do Meu Álbum | em breve |
-| 03 | Curtigrama | em breve |
-| 04 | Como me vejo, como me veem | em breve |
-| 05 | Texto Urbanidade | em breve |
+| 04 | Como me vejo, como me veem (Janela de Johari) | em breve |
 | 06 | Árvore e Âncoras | em breve |
 | 07 | Mundo SENAI | em breve |
 | — | Avaliação (autoavaliação, equipe e análise crítica) | em breve |
@@ -68,9 +66,7 @@ portfolio/
 ├── index.html            a landing page
 ├── README.md             este índice
 ├── 02-capa-do-album/
-├── 03-curtigrama/
 ├── 04-como-me-veem/
-├── 05-urbanidade/
 ├── 06-arvore-e-ancoras/
 └── 07-mundo-senai/
 ```
