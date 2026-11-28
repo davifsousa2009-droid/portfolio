@@ -9,7 +9,7 @@ Estudante do curso Técnico em Informática no SENAI, em Varginha (MG), a caminh
 | Nº | Atividade | Repositório |
 |----|-----------|-------|
 | 01 | Portfólio + Landing Page | [index.html](index.html) |
-| 02 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) (em andamento) |
+| 02 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) |
 | 04 | Como me vejo, como me veem (Janela de Johari) | em breve |
 | 06 | Árvore e Âncoras | em breve |
 | 07 | Mundo SENAI | em breve |
