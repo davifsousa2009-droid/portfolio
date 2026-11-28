@@ -11,7 +11,7 @@ Estudante do curso Técnico em Informática no SENAI, em Varginha (MG), a caminh
 | 01 | Portfólio + Landing Page | [index.html](index.html) |
 | 02 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) |
 | 04 | Como me vejo, como me veem (Janela de Johari) | em breve |
-| 06 | Árvore e Âncoras | [página](https://davifsousa2009-droid.github.io/arvore-genealogica/) · [repositório](https://github.com/davifsousa2009-droid/arvore-genealogica) (em andamento) |
+| 06 | Árvore e Âncoras | [página](https://davifsousa2009-droid.github.io/arvore-genealogica/) · [repositório](https://github.com/davifsousa2009-droid/arvore-genealogica) |
 | 07 | Mundo SENAI | em breve |
 | — | Avaliação (autoavaliação, equipe e análise crítica) | em breve |
 
