@@ -37,5 +37,8 @@ As duas imagens foram geradas pela IA com código (SVG e Python), não desenhada
 
 - Na primeira versão, a IA usou só o que já estava no meu site e não perguntou dos
   meus gostos. A capa ficou genérica e eu percebi isso assim que vi a imagem.
-- A IA não pode usar o escudo do Cruzeiro, porque é marca registrada e as regras
-  proíbem copiar arte de outros. A referência ao time ficou nas cores e na constelação.
+
+## Observação
+
+Não usei o escudo do Cruzeiro, porque é marca registrada e as regras proíbem copiar
+arte de outros. A referência ao time ficou nas cores e na constelação.
