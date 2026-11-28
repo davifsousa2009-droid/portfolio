@@ -6,10 +6,10 @@ Estudante do curso Técnico em Informática no SENAI, em Varginha (MG), a caminh
 
 ## Entregas da Etapa 1
 
-| Nº | Atividade | Pasta |
+| Nº | Atividade | Repositório |
 |----|-----------|-------|
 | 01 | Portfólio + Landing Page | [index.html](index.html) |
-| 02 | Capa do Meu Álbum | em breve |
+| 02 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) (em andamento) |
 | 04 | Como me vejo, como me veem (Janela de Johari) | em breve |
 | 06 | Árvore e Âncoras | em breve |
 | 07 | Mundo SENAI | em breve |
@@ -32,8 +32,8 @@ visibilidade no mercado de trabalho, voltado para a área de cibersegurança.
 
 Ele também reúne as entregas da Etapa 1 da unidade curricular
 **Mundo do Trabalho**, que trata de autoconhecimento e projeto de vida.
-Cada atividade tem a própria pasta, numerada na ordem em que foi feita,
-e todas trazem um `PROCESSO.md` que mostra como cheguei ao resultado:
+Cada atividade tem o próprio repositório, listado na tabela acima,
+e todos trazem um `PROCESSO.md` que mostra como cheguei ao resultado:
 o que pedi à IA, o que ela devolveu, o que eu mudei e onde ela errou.
 
 ## A página
@@ -58,18 +58,6 @@ Como quero seguir na área, apliquei o que estou aprendendo no próprio site:
 
 HTML, CSS e JavaScript em um único arquivo, sem frameworks nem bibliotecas.
 Publicado com GitHub Pages.
-
-## Estrutura
-
-```
-portfolio/
-├── index.html            a landing page
-├── README.md             este índice
-├── 02-capa-do-album/
-├── 04-como-me-veem/
-├── 06-arvore-e-ancoras/
-└── 07-mundo-senai/
-```
 
 ## Contato
 
