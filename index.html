@@ -195,6 +195,14 @@ section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
 .proj p{color:var(--muted);font-size:.95rem;flex:1}
 .proj .open{display:flex;justify-content:space-between;align-items:center;font-size:.88rem;color:var(--text);border-top:1px dashed var(--line);padding-top:12px}
 .proj .open svg{transition:transform .2s}
+/* cards das entregas: numero e selo de status */
+.proj-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.proj-top .num{font-family:var(--pixel);font-size:.8rem;color:var(--muted)}
+.selo{font-size:.72rem;padding:3px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.selo.ok{color:#4ade80;border-color:#4ade80}
+.selo.andamento{color:var(--accent);border-color:var(--accent)}
+.proj.soon{opacity:.45;cursor:default}
+.proj.soon:hover{border-color:var(--line)}
 .proj:hover .open svg{transform:translate(3px,-3px)}
 .proj.gh{background:var(--text);color:var(--bg);border-color:var(--text)}
 .proj.gh p{color:#3d474f}
@@ -672,34 +680,50 @@ kbd{font:400 .85em var(--pixel);border:1px solid var(--line);border-bottom-width
         <div class="win-fold"><div class="win-body">
           <div class="sec-head">
             <h2>Projetos</h2>
-            <p>As entregas do módulo Projeto de Vida e o que estiver no meu GitHub.</p>
+            <p>As entregas da Etapa 1 de Mundo do Trabalho e o que estiver no meu GitHub.</p>
           </div>
           <div class="grid3">
-            <a class="card proj boot" href="#">
+            <a class="card proj boot" href="https://github.com/davifsousa2009-droid/portfolio/tree/main/02-capa-do-album" target="_blank" rel="noopener noreferrer">
+              <div class="proj-top"><span class="num">02</span><span class="selo andamento">Em andamento</span></div>
               <h3>Capa do Meu Álbum</h3>
               <p>Minha história contada como a capa de um disco.</p>
               <span class="open">Abrir pasta <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
             </a>
-            <a class="card proj boot" href="#">
-              <h3>Dashboard Quem Sou Eu</h3>
-              <p>Gostos, valores e habilidades organizados em um painel.</p>
-              <span class="open">Abrir pasta <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
-            </a>
-            <a class="card proj boot" href="#">
-              <h3>Árvore das Profissões</h3>
-              <p>Os caminhos da informática que levam até a cibersegurança.</p>
-              <span class="open">Abrir pasta <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
-            </a>
-            <a class="card proj boot" href="#">
-              <h3>Âncoras de Carreira</h3>
-              <p>O que me prende a uma carreira e do que eu não abro mão.</p>
-              <span class="open">Abrir pasta <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
-            </a>
-            <a class="card proj boot" href="#">
-              <h3>Manifesto</h3>
-              <p>O que eu defendo, escrito em primeira pessoa.</p>
-              <span class="open">Abrir pasta <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" stroke="currentColor" stroke-width="2" fill="none"/></svg></span>
-            </a>
+            <!-- entrega ainda nao publicada: card apagado e sem link -->
+            <div class="card proj boot soon" aria-disabled="true">
+              <div class="proj-top"><span class="num">03</span><span class="selo">Em breve</span></div>
+              <h3>Curtigrama</h3>
+              <p>Realizações, sonhos, deveres e valores.</p>
+              <span class="open">Em breve</span>
+            </div>
+            <!-- entrega ainda nao publicada: card apagado e sem link -->
+            <div class="card proj boot soon" aria-disabled="true">
+              <div class="proj-top"><span class="num">04</span><span class="selo">Em breve</span></div>
+              <h3>Como me vejo, como me veem</h3>
+              <p>O que eu vejo em mim e o que os outros veem.</p>
+              <span class="open">Em breve</span>
+            </div>
+            <!-- entrega ainda nao publicada: card apagado e sem link -->
+            <div class="card proj boot soon" aria-disabled="true">
+              <div class="proj-top"><span class="num">05</span><span class="selo">Em breve</span></div>
+              <h3>Texto Urbanidade</h3>
+              <p>Meu texto sobre convivência.</p>
+              <span class="open">Em breve</span>
+            </div>
+            <!-- entrega ainda nao publicada: card apagado e sem link -->
+            <div class="card proj boot soon" aria-disabled="true">
+              <div class="proj-top"><span class="num">06</span><span class="selo">Em breve</span></div>
+              <h3>Árvore e Âncoras</h3>
+              <p>Minha família, as profissões e o que me prende a uma carreira.</p>
+              <span class="open">Em breve</span>
+            </div>
+            <!-- entrega ainda nao publicada: card apagado e sem link -->
+            <div class="card proj boot soon" aria-disabled="true">
+              <div class="proj-top"><span class="num">07</span><span class="selo">Em breve</span></div>
+              <h3>Mundo SENAI</h3>
+              <p>A apresentação no SENAI e o que aprendi com ela.</p>
+              <span class="open">Em breve</span>
+            </div>
             <a class="card proj gh boot" href="https://github.com/davifsousa2009-droid" target="_blank" rel="noopener noreferrer">
               <h3>Tudo no GitHub</h3>
               <p>Códigos, testes e os próximos projetos aparecem primeiro lá.</p>
