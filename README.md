@@ -4,10 +4,21 @@ Estudante do curso Técnico em Informática no SENAI, em Varginha (MG), a caminh
 
 🔗 **Página publicada:** https://davifsousa2009-droid.github.io/portfolio/
 
-## Entregas da Etapa 1
+## Projetos
 
-| Nº | Atividade | Repositório |
-|----|-----------|-------|
+Cada projeto tem o próprio repositório. No site, cada um aparece num card com miniatura,
+título, descrição e link para o repositório.
+
+| Nº | Projeto | Repositório |
+|----|---------|-------------|
+| 1 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) |
+| 2 | Árvore das Profissões | [arvore-genealogica](https://github.com/davifsousa2009-droid/arvore-genealogica) · [ver página](https://davifsousa2009-droid.github.io/arvore-genealogica/) |
+| 3 | Janela de Johari | em breve |
+| 4 | Registro do Mundo SENAI 2026 | [mundo-senai](https://github.com/davifsousa2009-droid/mundo-senai) |
+
+As miniaturas dos cards ficam na pasta [img/](img/).
+
+----|-----------|-------|
 | 01 | Portfólio + Landing Page | [index.html](index.html) |
 | 02 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) |
 | 04 | Como me vejo, como me veem (Janela de Johari) | em breve |
