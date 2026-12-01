@@ -13,7 +13,7 @@ título, descrição e link para o repositório.
 |----|---------|-------------|
 | 1 | Capa do Meu Álbum | [capa-do-album](https://github.com/davifsousa2009-droid/capa-do-album) |
 | 2 | Árvore das Profissões | [arvore-genealogica](https://github.com/davifsousa2009-droid/arvore-genealogica) · [ver página](https://davifsousa2009-droid.github.io/arvore-genealogica/) |
-| 3 | Janela de Johari | em breve |
+| 3 | Janela de Johari | [janela-de-johari](https://github.com/davifsousa2009-droid/janela-de-johari) · [ver página](https://davifsousa2009-droid.github.io/janela-de-johari/) |
 | 4 | Registro do Mundo SENAI 2026 | [mundo-senai](https://github.com/davifsousa2009-droid/mundo-senai) |
 
 As miniaturas dos cards ficam na pasta [img/](img/).
