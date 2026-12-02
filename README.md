@@ -62,7 +62,6 @@ A landing page tem a estética de um terminal com elementos de jogo:
 Como quero seguir na área, apliquei o que estou aprendendo no próprio site:
 
 - **Content Security Policy:** limita o que a página pode carregar e executar
-- **security.txt** (RFC 9116): diz como relatar uma falha encontrada no site
 - telefone escondido até o visitante clicar em "Mostrar número"
 
 ## Tecnologias
