@@ -15,6 +15,7 @@ título, descrição e link para o repositório.
 | 2 | Árvore das Profissões | [arvore-genealogica](https://github.com/davifsousa2009-droid/arvore-genealogica) · [ver página](https://davifsousa2009-droid.github.io/arvore-genealogica/) |
 | 3 | Janela de Johari | [janela-de-johari](https://github.com/davifsousa2009-droid/janela-de-johari) · [ver página](https://davifsousa2009-droid.github.io/janela-de-johari/) |
 | 4 | Registro do Mundo SENAI 2026 | [mundo-senai](https://github.com/davifsousa2009-droid/mundo-senai) |
+| 5 | Rota Ciber (plano de cibersegurança) | [rota-ciber](https://github.com/davifsousa2009-droid/rota-ciber) · [ver página](https://davifsousa2009-droid.github.io/rota-ciber/) |
 
 As miniaturas dos cards ficam na pasta [img/](img/).
 
